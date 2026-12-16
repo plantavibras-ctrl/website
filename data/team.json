@@ -1,0 +1,13 @@
+{
+  "_help": "The character carousel, in this order. 'video' and 'poster' are in assets/vids/ and assets/img/. Add a 'bio' line if you want one under the tags.",
+  "team": [
+    { "name": "alfons", "role": "Fundador", "tags": ["Vibracions", "Estratègia"], "video": "alf.webm", "poster": "alf-poster.webp" },
+    { "name": "Max", "role": "CTO · L'app", "tags": ["AI/ML", "Cloud"], "video": "max.webm", "poster": "max-poster.webp" },
+    { "name": "Elisa", "role": "Gestió del talent", "tags": ["Talent", "Cultura"], "video": "eli.webm", "poster": "eli-poster.webp" },
+    { "name": "Albert", "role": "Gestió de sistemes", "tags": ["RRPP", "RRHH"], "video": "albe.webm", "poster": "albe-poster.webp" },
+    { "name": "Alicia", "role": "Electroencefalografia", "tags": ["EEG"], "video": "alicia.webm", "poster": "alicia-poster.webp" },
+    { "name": "Niklas", "role": "Operacions", "tags": ["Sistemes", "Devs"], "video": "nik.webm", "poster": "nik-poster.webp" },
+    { "name": "Andy", "role": "Low Hz", "tags": ["LFO", "Bass"], "video": "andi.webm", "poster": "andi-poster.webp" },
+    { "name": "Josman", "role": "Seguretat", "tags": ["Seguretat", "Riscos"], "video": "jos.webm", "poster": "jos-poster.webp" }
+  ]
+}
